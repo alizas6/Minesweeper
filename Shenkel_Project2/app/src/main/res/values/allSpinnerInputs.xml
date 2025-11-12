@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="numRows">
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+
+    <string-array name="numCols">
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+
+    <string-array name="percentMines">
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+    </string-array>
+
+    <string-array name="covList">
+        <item>Red</item>
+        <item>Green</item>
+        <item>Yellow</item>
+        <item>purple</item>
+        <item>orange</item>
+    </string-array>
+
+    <string-array name="uncList">
+        <item>Red</item>
+        <item>Green</item>
+        <item>Yellow</item>
+        <item>purple</item>
+        <item>orange</item>
+    </string-array>
+
+    <string-array name="susList">
+        <item>Red</item>
+        <item>Green</item>
+        <item>Yellow</item>
+        <item>purple</item>
+        <item>orange</item>
+    </string-array>
+
+    <string-array name="mineList">
+        <item>Red</item>
+        <item>Green</item>
+        <item>Yellow</item>
+        <item>purple</item>
+        <item>orange</item>
+    </string-array>
+</resources>

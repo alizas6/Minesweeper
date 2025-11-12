@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/secondWindow"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/Minesweeper"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="20dp"
+        android:fontFamily="sans-serif-smallcaps"
+        android:paddingBottom="50dp"
+        android:text="Minesweeper"
+        android:textSize="34sp" />
+
+    <ImageView
+        android:id="@+id/gameLogo"
+        android:layout_width="369dp"
+        android:layout_height="292dp"
+        android:layout_below="@id/Minesweeper"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="19dp"
+        app:srcCompat="@drawable/shopping" />
+
+    <TextView
+        android:id="@+id/Instructions"
+        android:layout_width="376dp"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/gameLogo"
+        android:layout_marginBottom="-252dp"
+        android:fontFamily="sans-serif-smallcaps"
+        android:paddingLeft="50dp"
+        android:text="The game board has X rows and Y columns, with all cells starting covered and a set percentage containing randomly placed mines. Tapping a non-flagged cell reveals it: if it’s a mine, the player loses and all mines are shown; if not, it displays how many surrounding cells contain mines. A zero reveals all adjacent cells automatically, continuing recursively. Long-tapping a covered cell places a flag to mark a suspected mine and prevents revealing; long-tapping again removes the flag. The player wins by revealing all non-mine cells and loses immediately upon revealing a mine."
+        android:textColor="#2E2C2C" />
+
+    <Button
+        android:id="@+id/buttonWindow1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/Instructions"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="38dp"
+        android:layout_marginBottom="-65dp"
+        android:backgroundTint="#363A36"
+        android:fontFamily="sans-serif-smallcaps"
+        android:onClick="goToSettingScreen"
+        android:text="Next" />
+
+</RelativeLayout>
